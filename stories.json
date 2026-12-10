@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-09T22:14:35.809046Z",
-  "story_count": 78,
-  "country_count": 37,
+  "generated_at": "2026-12-10T23:54:44.258687Z",
+  "story_count": 85,
+  "country_count": 39,
   "countries": [
     {
       "code": "US",
@@ -18,7 +18,7 @@
           "summary": "Atlanta hospital reaches milestone of 1,000 organ transplants in single year.",
           "extended_summary": "Emory University Hospital's Transplant Center became the first U.S. facility to perform 1,000 successful organ transplants within a calendar year. The achievement reflects operational scaling in transplant surgery—a field historically constrained by donor availability and surgical capacity. While the milestone itself is noteworthy, the underlying question is whether this represents expanded access to transplants for waiting patients or mainly reflects one hospital's efficiency gains. The metric matters for understanding whether such breakthroughs translate into reduced transplant wait times nationwide.",
           "source": "Good News Network",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:12:50.107683+00:00",
           "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
           "cover": {
@@ -33,7 +33,7 @@
           "summary": "Nonprofit rehabs and adopts out over 2,000 stray cats in San Bernardino.",
           "extended_summary": "Jaina Spagis founded Cats of San Bernardino after encountering high numbers of feral cats in her neighborhood. The nonprofit has successfully rehabilitated and placed 2,000+ cats into homes through adoption. The organization addresses urban animal welfare by tackling overpopulation and providing care infrastructure, creating measurable outcomes in a specific geographic area.",
           "source": "Good News Network",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:13:07.031164+00:00",
           "link": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
           "cover": {
@@ -48,7 +48,7 @@
           "summary": "Maine town's absentee rental limits attract permanent residents and preserve housing stock.",
           "extended_summary": "A Maine municipality implemented restrictions on out-of-town vacation rental ownership to stabilize its year-round community. The policy yielded measurable results: absentee property ownership declined, over 36 new permanent residents relocated to the town, and rental housing stock increased. The intervention addresses the structural problem of short-term rental markets pricing out local residents—a challenge affecting many tourist-dependent communities.",
           "source": "Good News Network",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:13:08.855582+00:00",
           "link": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/",
           "cover": {
@@ -63,7 +63,7 @@
           "summary": "Infant with terminal brain cancer achieves full remission after enrollment in St. Jude clinical trial.",
           "extended_summary": "An infant diagnosed with aggressive brain cancer and given weeks to live was enrolled in a clinical trial at St. Jude Children's Hospital, one of 15 institutions the family contacted. The trial focused specifically on her cancer type, and she achieved complete remission. The case illustrates how precision matching between patient diagnosis and active research protocols can produce measurable clinical outcomes.",
           "source": "Good News Network",
-          "time": "4d ago",
+          "time": "5d ago",
           "first_seen_at": "2026-12-05T16:12:54.576563+00:00",
           "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
           "cover": {
@@ -78,7 +78,7 @@
           "summary": "The Nature Conservancy transferred 126 acres of Massachusetts wetlands to Indigenous management.",
           "extended_summary": "The Nature Conservancy conveyed 126 acres of salt marsh and habitat in Eastham, Massachusetts to the Native Land Conservancy, a Mashpee-based Indigenous nonprofit, in October. The transfer represents a documented land repatriation effort addressing historical dispossession in the region. While the acreage and recipient are clearly specified, the article lacks detail on management outcomes, long-term conservation metrics, or measurable ecological or economic benefits resulting from the ownership change.",
           "source": "Good News Network",
-          "time": "4d ago",
+          "time": "5d ago",
           "first_seen_at": "2026-12-05T16:13:07.472540+00:00",
           "link": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
           "cover": {
@@ -95,7 +95,7 @@
       "flag": "🇲🇾",
       "lat": 3.14,
       "lng": 101.69,
-      "count": 5,
+      "count": 4,
       "stories": [
         {
           "tag": "environment",
@@ -103,7 +103,7 @@
           "summary": "Otter sightings in Kuala Lumpur's Klang River mark measurable success of urban waterway restoration.",
           "extended_summary": "Smooth-coated otters, a vulnerable species, are returning to Malaysia's Klang River after decades of degradation. The river was once rated Class 5—the worst pollution category—but remediation efforts have upgraded it to Class 3. The otter reappearance indicates ecosystem recovery in an urban setting and validates Malaysia's investment in river restoration infrastructure.",
           "source": "Mongabay",
-          "time": "1d ago",
+          "time": "2d ago",
           "first_seen_at": "2026-12-08T19:24:44.433491+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
           "cover": {
@@ -118,7 +118,7 @@
           "summary": "Bajau communities transition from destructive industrial diving back to traditional freediving practices.",
           "extended_summary": "The Bajau people of Southeast Asia have reversed a shift toward air-compressor diving that depleted fish stocks and harmed marine ecosystems. A ban on compressor diving, paired with support for traditional freediving methods, helps restore both ocean health and cultural practices that sustained Bajau livelihoods for generations. This approach balances economic needs with environmental recovery in a region dependent on marine resources.",
           "source": "Mongabay",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:50:11.562891+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
           "cover": {
@@ -133,7 +133,7 @@
           "summary": "Community patrol protects Malaysia's critically endangered river terrapins from poaching at night.",
           "extended_summary": "The Terrapin Guardians, a local monitoring team in Kemaman, Malaysia, conduct nightly riverbank patrols to protect critically endangered river terrapins from illegal egg collection and poaching. The initiative represents a community-driven conservation approach addressing habitat loss and declining populations in Southeast Asian waterways. By combining volunteer surveillance with local ecological knowledge, the program demonstrates how grassroots engagement can support species recovery without external funding or institutional overhead.",
           "source": "Mongabay",
-          "time": "13d ago",
+          "time": "14d ago",
           "first_seen_at": "2026-11-26T17:38:13.256909+00:00",
           "link": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/",
           "cover": {
@@ -143,14 +143,109 @@
           }
         },
         {
-          "tag": "community",
-          "title": "Borneo Indigenous groups turn land rights victory into warning for future generations",
-          "summary": "Indigenous Borneo groups win land rights case against oil palm plantation after three-year legal battle.",
-          "extended_summary": "Indigenous communities in Malaysian Borneo successfully defended their customary land rights against an oil palm company threatening both their territory and a UNESCO World Heritage Site. The three-year legal battle culminated in a memorial stone ceremony marking the victory. The case demonstrates indigenous groups' capacity to mobilize legal challenges against industrial expansion, though the article provides limited detail on specific policy changes or whether this establishes precedent for future land disputes.",
+          "tag": "environment",
+          "title": "Kuala Lumpur otters raise river revival hopes",
+          "summary": "Otter populations return to Kuala Lumpur's polluted rivers, signaling ecosystem recovery.",
+          "extended_summary": "Smooth-coated otters are reappearing in Malaysian waterways, particularly along the Klang River, which faced severe pollution problems. The sightings suggest improved water quality and habitat conditions in urban areas. While the article doesn't quantify population growth or establish causation for recovery, the return of a sensitive species to previously degraded ecosystems indicates measurable environmental progress in the capital.",
           "source": "Mongabay",
-          "time": "20d ago",
-          "first_seen_at": "2026-11-19T16:26:57.975109+00:00",
-          "link": "https://news.mongabay.com/2026/11/borneo-indigenous-groups-turn-land-rights-victory-into-warning-for-future-generations/",
+          "time": "17d ago",
+          "first_seen_at": "2026-11-23T19:06:05.103185+00:00",
+          "link": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/",
+          "cover": {
+            "type": "template",
+            "template_id": "leaves",
+            "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "lat": -15.78,
+      "lng": -47.93,
+      "count": 4,
+      "stories": [
+        {
+          "tag": "environment",
+          "title": "In Brazil’s burning Amazon, residents take a growing role in fighting fires",
+          "summary": "Amazon village deploys community fire alert system to reduce wildfire response times and damage.",
+          "extended_summary": "Residents in Alter do Chão, a Brazilian Amazon village, launched a grassroots fire detection network that alerts locals to smoke via text and WhatsApp, enabling rapid response. When a fire was spotted in October 2023, drone imagery and coordinates reached firefighters in under 15 minutes, limiting spread to 58 hectares instead of the 1,160 hectares burned in a similar area years prior. These volunteer initiatives emerged from community frustration with government response gaps during El Niño-intensified fire seasons, supplementing official efforts across the region.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:47.427127+00:00",
+          "link": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
+          "cover": {
+            "type": "template",
+            "template_id": "leaves",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "environment",
+          "title": "Brazil’s President Lula moves to recognize Chief Raoni’s Indigenous land",
+          "summary": "Brazil formally recognizes Indigenous territory of Kayapó and Juruna peoples in Amazon.",
+          "extended_summary": "Brazil's government has initiated formal recognition of the 362,000-hectare Kapôt Nhĩnore Indigenous Territory, homeland of the Kayapó and Juruna peoples in the southern Amazon. The move represents structural protection for one of the rainforest's most biodiverse regions and affirms land rights for communities facing ongoing deforestation pressure. While formal recognition remains pending completion, the government action signals a policy shift toward Indigenous sovereignty and Amazon conservation under President Lula's administration.",
+          "source": "Mongabay",
+          "time": "14d ago",
+          "first_seen_at": "2026-11-26T17:38:15.291035+00:00",
+          "link": "https://news.mongabay.com/short-article/2026/11/brazils-president-lula-moves-to-recognize-chief-raonis-indigenous-land/",
+          "cover": {
+            "type": "template",
+            "template_id": "wave",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "health",
+          "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
+          "summary": "Brazil reports 68% reduction in viral infections after releasing Wolbachia-infected mosquitoes.",
+          "extended_summary": "A four-year trial in Brazil using Wolbachia-infected mosquitoes achieved a 68% reduction in dengue, Zika, and chikungunya infections among schoolchildren. The bacterium prevents mosquitoes from transmitting these viruses, addressing a major public-health burden across tropical regions. Results demonstrate population-scale efficacy of this biological control method, offering a scalable alternative to chemical interventions.",
+          "source": "Good News Network",
+          "time": "15d ago",
+          "first_seen_at": "2026-11-25T17:52:39.808601+00:00",
+          "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
+          "cover": {
+            "type": "template",
+            "template_id": "sun",
+            "color_scheme": "gold"
+          }
+        },
+        {
+          "tag": "environment",
+          "title": "Lear’s macaw recovery may be stalling after two decades of growth in Brazil",
+          "summary": "Brazil's Lear's macaw population stabilizes after two decades of conservation gains.",
+          "extended_summary": "A census of Lear's macaws in Bahia state's Caatinga forest documented 2,476 birds across 15 roosting sites, suggesting the species' growth has plateaued after steady increases since the 1990s. The critically endangered parrot, found nowhere else on Earth, was brought back from near-extinction through decades of habitat protection and breeding programs. While the stabilization indicates conservation success, researchers now face the challenge of determining whether populations can grow further or if current strategies require adjustment.",
+          "source": "Mongabay",
+          "time": "10d ago",
+          "first_seen_at": "2026-11-30T20:03:39.319500+00:00",
+          "link": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+          "cover": {
+            "type": "template",
+            "template_id": "leaves",
+            "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "lat": -35.28,
+      "lng": 149.13,
+      "count": 4,
+      "stories": [
+        {
+          "tag": "community",
+          "title": "One Year After The Bondi Attack: The Kitchen Showing Us What's Possible",
+          "summary": "Community kitchen expanded meal distribution to 2,500 daily servings while fostering social connection.",
+          "extended_summary": "Our Big Kitchen, rooted in Sydney's Orthodox Jewish community but open to all, operates a scaled meal program delivering over 2,500 meals daily across 21 years. Following the December 2024 Bondi shootings, the kitchen became a gathering space where people sought connection and purpose beyond food assistance. The model challenges traditional charity by emphasizing mutual participation and usefulness, with founders Rabbi Dovid and Laya Slavin demonstrating how pre-existing community infrastructure can serve broader social cohesion during crises.",
+          "source": "Fix the News",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:54:31.197416+00:00",
+          "link": "https://substack.fixthenews.com/p/one-year-after-the-bondi-attack-the-517963c0",
           "cover": {
             "type": "template",
             "template_id": "circles",
@@ -159,13 +254,43 @@
         },
         {
           "tag": "environment",
-          "title": "Kuala Lumpur otters raise river revival hopes",
-          "summary": "Otter populations return to Kuala Lumpur's polluted rivers, signaling ecosystem recovery.",
-          "extended_summary": "Smooth-coated otters are reappearing in Malaysian waterways, particularly along the Klang River, which faced severe pollution problems. The sightings suggest improved water quality and habitat conditions in urban areas. While the article doesn't quantify population growth or establish causation for recovery, the return of a sensitive species to previously degraded ecosystems indicates measurable environmental progress in the capital.",
+          "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
+          "summary": "Sea cucumber lifespan research prompts fisheries management reassessment.",
+          "extended_summary": "Two studies on commercially harvested sea cucumber species in the Great Barrier Reef found these organisms live significantly longer than fisheries models previously assumed. Research on leopardfish and black teatfish revealed lifespans extending decades beyond earlier estimates. Since fishing quotas and sustainability policies rely on accurate population data, these findings have direct implications for how fisheries regulators set harvest limits and manage these economically important marine resources.",
           "source": "Mongabay",
-          "time": "16d ago",
-          "first_seen_at": "2026-11-23T19:06:05.103185+00:00",
-          "link": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/",
+          "time": "1d ago",
+          "first_seen_at": "2026-12-09T22:13:49.089554+00:00",
+          "link": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
+          "cover": {
+            "type": "template",
+            "template_id": "mountain",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "environment",
+          "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
+          "summary": "Indigenous land management practices protect endangered desert lizard populations in Australia.",
+          "extended_summary": "Indigenous communities in Western Australia's desert regions are leading conservation efforts for the great desert skink, a family-oriented species that constructs burrow systems. The initiative combines traditional ecological knowledge with modern conservation strategies to protect the species' habitat and social structures. This approach demonstrates how Indigenous-led management can address biodiversity loss while respecting land stewardship practices refined over generations.",
+          "source": "Mongabay",
+          "time": "5d ago",
+          "first_seen_at": "2026-12-05T16:13:27.475319+00:00",
+          "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+          "cover": {
+            "type": "template",
+            "template_id": "wave",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "environment",
+          "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
+          "summary": "Indigenous rangers restore millions of acres using cultural burning practices across Australian desert.",
+          "extended_summary": "Nearly 900 Indigenous rangers organized through the nonprofit Indigenous Desert Alliance implement traditional fire management across vast desert regions in Australia. The initiative, described as the world's largest Indigenous-led conservation effort, coordinates 70 ranger teams to restore ecosystems and improve land health. Cultural burning—a practice refined over millennia—reduces catastrophic wildfires while regenerating vegetation and supporting biodiversity across millions of acres.",
+          "source": "Mongabay",
+          "time": "8d ago",
+          "first_seen_at": "2026-12-02T04:10:41.215892+00:00",
+          "link": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
           "cover": {
             "type": "template",
             "template_id": "leaves",
@@ -188,7 +313,7 @@
           "summary": "Heat insurance program in India compensates workers for lost income during extreme temperatures.",
           "extended_summary": "Gujarat's heat insurance scheme provides financial protection to agricultural workers when temperatures exceed safe working thresholds. The program addresses occupational health risks in a region where summer conditions regularly make outdoor labor dangerous, particularly for vulnerable workers. By compensating income loss on high-heat days, the initiative reduces pressure on workers to risk heat-related illness while maintaining economic stability during peak summer months.",
           "source": "Reasons to be Cheerful",
-          "time": "7d ago",
+          "time": "8d ago",
           "first_seen_at": "2026-12-02T04:10:03.825171+00:00",
           "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
           "cover": {
@@ -203,7 +328,7 @@
           "summary": "Women farmers in Uttarakhand cultivate endangered Himalayan medicinal plants, reversing biodiversity loss.",
           "extended_summary": "Women farmers in India's Uttarakhand region are cultivating high-altitude medicinal plants like Picrorhiza kurroa and Valeriana jatamansi that faced extinction from overharvesting. Led by farmer Guddi Devi, the initiative restores both endangered species and traditional livelihoods across alpine meadows. The approach addresses dual pressures: habitat degradation and economic survival for mountain communities dependent on these resources.",
           "source": "Mongabay",
-          "time": "13d ago",
+          "time": "14d ago",
           "first_seen_at": "2026-11-26T17:38:11.122922+00:00",
           "link": "https://news.mongabay.com/2026/11/how-uttarakhands-women-farmers-are-reviving-endangered-himalayan-medicinal-plants/",
           "cover": {
@@ -218,67 +343,12 @@
           "summary": "Indian entrepreneurs create paper from rhino dung, giving villagers economic incentive to protect endangered animals.",
           "extended_summary": "An Indian father-daughter team developed a commercial paper product using dung from protected rhinos, with harvesting managed by local villagers. By creating a direct economic link between rhino conservation and community income, the initiative addresses poaching incentives while generating livelihoods. The model demonstrates how wildlife protection and rural economic development can align, though the article lacks specific metrics on adoption rates, rhino population impact, or villager earnings.",
           "source": "Good News Network",
-          "time": "19d ago",
+          "time": "20d ago",
           "first_seen_at": "2026-11-20T15:58:18.467348+00:00",
           "link": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
           "cover": {
             "type": "template",
             "template_id": "mountain",
-            "color_scheme": "moss"
-          }
-        }
-      ]
-    },
-    {
-      "code": "BR",
-      "name": "Brazil",
-      "flag": "🇧🇷",
-      "lat": -15.78,
-      "lng": -47.93,
-      "count": 3,
-      "stories": [
-        {
-          "tag": "environment",
-          "title": "Brazil’s President Lula moves to recognize Chief Raoni’s Indigenous land",
-          "summary": "Brazil formally recognizes Indigenous territory of Kayapó and Juruna peoples in Amazon.",
-          "extended_summary": "Brazil's government has initiated formal recognition of the 362,000-hectare Kapôt Nhĩnore Indigenous Territory, homeland of the Kayapó and Juruna peoples in the southern Amazon. The move represents structural protection for one of the rainforest's most biodiverse regions and affirms land rights for communities facing ongoing deforestation pressure. While formal recognition remains pending completion, the government action signals a policy shift toward Indigenous sovereignty and Amazon conservation under President Lula's administration.",
-          "source": "Mongabay",
-          "time": "13d ago",
-          "first_seen_at": "2026-11-26T17:38:15.291035+00:00",
-          "link": "https://news.mongabay.com/short-article/2026/11/brazils-president-lula-moves-to-recognize-chief-raonis-indigenous-land/",
-          "cover": {
-            "type": "template",
-            "template_id": "wave",
-            "color_scheme": "moss"
-          }
-        },
-        {
-          "tag": "health",
-          "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
-          "summary": "Brazil reports 68% reduction in viral infections after releasing Wolbachia-infected mosquitoes.",
-          "extended_summary": "A four-year trial in Brazil using Wolbachia-infected mosquitoes achieved a 68% reduction in dengue, Zika, and chikungunya infections among schoolchildren. The bacterium prevents mosquitoes from transmitting these viruses, addressing a major public-health burden across tropical regions. Results demonstrate population-scale efficacy of this biological control method, offering a scalable alternative to chemical interventions.",
-          "source": "Good News Network",
-          "time": "14d ago",
-          "first_seen_at": "2026-11-25T17:52:39.808601+00:00",
-          "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-          "cover": {
-            "type": "template",
-            "template_id": "sun",
-            "color_scheme": "gold"
-          }
-        },
-        {
-          "tag": "environment",
-          "title": "Lear’s macaw recovery may be stalling after two decades of growth in Brazil",
-          "summary": "Brazil's Lear's macaw population stabilizes after two decades of conservation gains.",
-          "extended_summary": "A census of Lear's macaws in Bahia state's Caatinga forest documented 2,476 birds across 15 roosting sites, suggesting the species' growth has plateaued after steady increases since the 1990s. The critically endangered parrot, found nowhere else on Earth, was brought back from near-extinction through decades of habitat protection and breeding programs. While the stabilization indicates conservation success, researchers now face the challenge of determining whether populations can grow further or if current strategies require adjustment.",
-          "source": "Mongabay",
-          "time": "9d ago",
-          "first_seen_at": "2026-11-30T20:03:39.319500+00:00",
-          "link": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
-          "cover": {
-            "type": "template",
-            "template_id": "leaves",
             "color_scheme": "moss"
           }
         }
@@ -298,7 +368,7 @@
           "summary": "Newsletter campaign raises $51,760 to electrify eleven maternity clinics in Nigeria.",
           "extended_summary": "Fix the News, a Substack newsletter, crowdfunded electricity infrastructure upgrades for Nigerian maternity clinics through a Giving Tuesday campaign. The initiative exceeded its original goal of four clinics, ultimately raising enough to equip eleven facilities plus operational funds. The campaign received 568 individual donations from readers, demonstrating sustained public engagement with solutions journalism and practical healthcare infrastructure needs in underserved regions.",
           "source": "Fix the News",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:50:45.414444+00:00",
           "link": "https://substack.fixthenews.com/p/364-measles-river-chief-kiwi-digital",
           "cover": {
@@ -313,7 +383,7 @@
           "summary": "Solar-powered medical kits improve maternal healthcare access in clinics without reliable electricity.",
           "extended_summary": "We Care Solar has deployed Solar Suitcase systems in maternity clinics across Nigeria and Sierra Leone, addressing a critical gap in obstetric care. Each $4,500 unit provides a decade of reliable power for lighting and medical equipment in facilities where midwives previously worked by phone torch during emergencies. Nigeria's maternal mortality rate exceeds five times the global average; improved lighting and equipment access during complications directly impacts survival outcomes during childbirth.",
           "source": "Fix the News",
-          "time": "11d ago",
+          "time": "12d ago",
           "first_seen_at": "2026-11-28T16:04:27.252532+00:00",
           "link": "https://substack.fixthenews.com/p/360-turn-on-the-lights-desaa-ai-vs",
           "cover": {
@@ -328,7 +398,7 @@
           "summary": "Solar power installed in Nigerian maternity clinics improves birth outcomes.",
           "extended_summary": "A campaign has raised $18,000+ toward equipping six maternity clinics in Nigeria with reliable solar electricity, with a stretched goal of $27,000. The initiative addresses a concrete infrastructure gap: reliable lighting enables midwives to safely conduct deliveries and newborn care. The organization projects the solar installations will facilitate approximately 8,000 additional births in properly lit facilities over the next decade, directly improving maternal and neonatal safety in settings where electricity access is limited.",
           "source": "Fix the News",
-          "time": "17d ago",
+          "time": "18d ago",
           "first_seen_at": "2026-11-22T15:10:13.847833+00:00",
           "link": "https://substack.fixthenews.com/p/362-trickle-down-walrus-death-row",
           "cover": {
@@ -353,7 +423,7 @@
           "summary": "Thailand bans rare earth mining chemicals to reduce transboundary river pollution from Myanmar.",
           "extended_summary": "Thailand's government implemented a chemical export ban on December 1st affecting 15 border districts, targeting four substances used in rare earth mining operations across Myanmar. The policy addresses documented water contamination flowing into Thai territory from unregulated mining sites. While the ban represents a concrete policy response to environmental degradation, its effectiveness depends on enforcement capacity and regional cooperation, particularly given Myanmar's regulatory challenges.",
           "source": "Mongabay",
-          "time": "2d ago",
+          "time": "3d ago",
           "first_seen_at": "2026-12-07T20:38:58.366368+00:00",
           "link": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
           "cover": {
@@ -368,7 +438,7 @@
           "summary": "Tiger population recovers in Thai sanctuary after decade-long prey restoration program.",
           "extended_summary": "Salak Phra Wildlife Sanctuary in western Thailand documented five Indochinese tigers via camera traps in 2025, including breeding pairs and juveniles, marking successful recolonization after a 10-year habitat restoration initiative. Researchers deliberately rebuilt prey populations to support tiger recovery in the reserve. The documented breeding and presence of young cubs indicate the conservation strategy is producing measurable ecological results, demonstrating that structured habitat restoration can reverse large predator population decline.",
           "source": "Mongabay",
-          "time": "9d ago",
+          "time": "10d ago",
           "first_seen_at": "2026-11-30T20:03:49.864739+00:00",
           "link": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
           "cover": {
@@ -383,7 +453,7 @@
           "summary": "Thai researchers use drones and satellites to map seagrass habitat critical for dugong survival.",
           "extended_summary": "Marine biologists at Prince of Songkla University combined surveillance drones, satellite imagery, and field surveys to identify how Thailand's dugong population depends on healthy seagrass meadows. The study demonstrates that dugongs concentrate feeding in stable, unfragmented habitat areas. This research provides actionable habitat data for conservation planning, addressing a key driver of dugong decline in Southeast Asia.",
           "source": "Mongabay",
-          "time": "9d ago",
+          "time": "10d ago",
           "first_seen_at": "2026-11-30T20:03:40.832633+00:00",
           "link": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/",
           "cover": {
@@ -408,7 +478,7 @@
           "summary": "Canadian entrepreneur scales successful local news model to 50 outlets with 250 journalists",
           "extended_summary": "Andrew Wilkinson launched a daily newsletter in Victoria in 2019 with a single reporter, addressing the collapse of local journalism across North America. The model proved sustainable enough that he is now expanding to 50 outlets employing 250 journalists across Canada. The initiative directly counters news deserts—regions with minimal local coverage—by rebuilding institutional reporting capacity, though the article provides limited data on funding sustainability or audience reach.",
           "source": "Guardian Upside",
-          "time": "9d ago",
+          "time": "10d ago",
           "first_seen_at": "2026-11-30T20:04:15.506447+00:00",
           "link": "https://www.theguardian.com/world/2021/may/03/local-media-can-survive-the-canadian-team-building-a-future-for-community-news",
           "cover": {
@@ -423,7 +493,7 @@
           "summary": "Indigenous communities and researchers collaborate to investigate cyanobacteria blooms in northern Canadian lakes.",
           "extended_summary": "Indigenous groups and government researchers in Canada's Northwest Territories are partnering to study harmful cyanobacteria blooms affecting northern lakes. The collaboration emerged following a suspected fuel spill investigation on Great Slave Lake in 2023, which revealed broader water quality concerns. This research initiative represents a structural shift toward Indigenous-led environmental monitoring and decision-making in managing aquatic ecosystem health across sub-arctic regions.",
           "source": "Mongabay",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:50:05.657147+00:00",
           "link": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/",
           "cover": {
@@ -438,68 +508,13 @@
           "summary": "Study documents unusually long-lived wolf in British Columbia, suggesting coexistence with Indigenous groups extends lifespan.",
           "extended_summary": "Researchers in coastal British Columbia identified an 11-year-old wolf, nearly double the typical 6-year average lifespan. The finding emerged from collaboration involving Indigenous groups and biologists studying wolf populations in areas with established coexistence practices. Older wolves may play important social roles within packs, suggesting that reduced conflict zones could affect animal survival and pack dynamics in measurable ways.",
           "source": "Mongabay",
-          "time": "1d ago",
+          "time": "2d ago",
           "first_seen_at": "2026-12-08T19:25:01.651919+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
           "cover": {
             "type": "template",
             "template_id": "orbit",
             "color_scheme": "sky"
-          }
-        }
-      ]
-    },
-    {
-      "code": "AU",
-      "name": "Australia",
-      "flag": "🇦🇺",
-      "lat": -35.28,
-      "lng": 149.13,
-      "count": 3,
-      "stories": [
-        {
-          "tag": "environment",
-          "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
-          "summary": "Sea cucumber lifespan research prompts fisheries management reassessment.",
-          "extended_summary": "Two studies on commercially harvested sea cucumber species in the Great Barrier Reef found these organisms live significantly longer than fisheries models previously assumed. Research on leopardfish and black teatfish revealed lifespans extending decades beyond earlier estimates. Since fishing quotas and sustainability policies rely on accurate population data, these findings have direct implications for how fisheries regulators set harvest limits and manage these economically important marine resources.",
-          "source": "Mongabay",
-          "time": "just now",
-          "first_seen_at": "2026-12-09T22:13:49.089554+00:00",
-          "link": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-          "cover": {
-            "type": "template",
-            "template_id": "mountain",
-            "color_scheme": "moss"
-          }
-        },
-        {
-          "tag": "environment",
-          "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
-          "summary": "Indigenous land management practices protect endangered desert lizard populations in Australia.",
-          "extended_summary": "Indigenous communities in Western Australia's desert regions are leading conservation efforts for the great desert skink, a family-oriented species that constructs burrow systems. The initiative combines traditional ecological knowledge with modern conservation strategies to protect the species' habitat and social structures. This approach demonstrates how Indigenous-led management can address biodiversity loss while respecting land stewardship practices refined over generations.",
-          "source": "Mongabay",
-          "time": "4d ago",
-          "first_seen_at": "2026-12-05T16:13:27.475319+00:00",
-          "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
-          "cover": {
-            "type": "template",
-            "template_id": "wave",
-            "color_scheme": "moss"
-          }
-        },
-        {
-          "tag": "environment",
-          "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
-          "summary": "Indigenous rangers restore millions of acres using cultural burning practices across Australian desert.",
-          "extended_summary": "Nearly 900 Indigenous rangers organized through the nonprofit Indigenous Desert Alliance implement traditional fire management across vast desert regions in Australia. The initiative, described as the world's largest Indigenous-led conservation effort, coordinates 70 ranger teams to restore ecosystems and improve land health. Cultural burning—a practice refined over millennia—reduces catastrophic wildfires while regenerating vegetation and supporting biodiversity across millions of acres.",
-          "source": "Mongabay",
-          "time": "7d ago",
-          "first_seen_at": "2026-12-02T04:10:41.215892+00:00",
-          "link": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-          "cover": {
-            "type": "template",
-            "template_id": "leaves",
-            "color_scheme": "moss"
           }
         }
       ]
@@ -518,7 +533,7 @@
           "summary": "Aerial chemical mapping of Peruvian forests reveals bird habitat use patterns for conservation planning.",
           "extended_summary": "Researchers used 2017 aerial scans to map chemical composition across Peru's Andean-Amazonian forests, then applied this data to understand bird habitat preferences. The study bridges remote sensing technology with ornithology to identify conservation gaps in how different forest types support bird populations. This approach offers a scalable method for targeting protection efforts in biodiverse regions where ground surveys are logistically difficult.",
           "source": "Mongabay",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:13:47.115558+00:00",
           "link": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
           "cover": {
@@ -533,7 +548,7 @@
           "summary": "Quechua rangers deploy camera traps to monitor Andean bears on their reserve.",
           "extended_summary": "Indigenous Quechua community members on a protected reserve in Peru have established a camera trap monitoring system for Andean bears, an endangered species. Led by volunteer rangers like Maribel Pacco, the initiative combines traditional territorial knowledge with wildlife monitoring technology. The project demonstrates community-led conservation capacity, though the article lacks specific data on bear population trends, funding mechanisms, or long-term sustainability measures that would confirm measurable ecological impact.",
           "source": "Mongabay",
-          "time": "18d ago",
+          "time": "19d ago",
           "first_seen_at": "2026-11-21T15:12:04.341466+00:00",
           "link": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/",
           "cover": {
@@ -548,7 +563,7 @@
           "summary": "Peru's first GPS-tracked wild condor chick will provide migration and survival data.",
           "extended_summary": "Researchers in Peru fitted an Andean condor chick named Uchuy with a satellite GPS transmitter while still in its nest, marking a first for wild Peruvian condors. The device will track the bird's initial flight, movement patterns, and threats encountered during early development. This data collection aims to improve conservation strategies for the critically endangered species by identifying migration routes and survival challenges facing young birds.",
           "source": "Mongabay",
-          "time": "2d ago",
+          "time": "3d ago",
           "first_seen_at": "2026-12-07T20:38:52.673024+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
           "cover": {
@@ -573,7 +588,7 @@
           "summary": "Palm oil fires expose gaps in major sustainability certification scheme",
           "extended_summary": "Indonesian fires affecting thousands of hectares in RSPO-certified concessions have prompted environmental organizations to scrutinize the Roundtable on Sustainable Palm Oil's accountability and enforcement mechanisms. The incident reveals a gap between certification standards and actual on-the-ground compliance among member companies. This case demonstrates both the existence of a verification system and its measurable limitations, raising questions about whether current protocols adequately prevent environmental damage in certified operations.",
           "source": "Mongabay",
-          "time": "15d ago",
+          "time": "16d ago",
           "first_seen_at": "2026-11-24T18:45:27.122107+00:00",
           "link": "https://news.mongabay.com/2026/11/indonesia-fires-test-palm-oil-certification-scheme-as-ngos-question-rspo-accountability/",
           "cover": {
@@ -588,13 +603,93 @@
           "summary": "Indonesian river dolphin population declining, but targeted conservation efforts show early promise.",
           "extended_summary": "Irrawaddy dolphins in Borneo's Mahakam River face threats from coal barges and industrial activity, with populations steep in decline. Marine biologists conducting field surveys document behavioral changes and habitat pressures. The article indicates conservation actions are underway, though specific outcomes, population numbers, or policy changes remain unclear. Evidence suggests intervention potential but lacks concrete metrics on effectiveness.",
           "source": "Mongabay",
-          "time": "2d ago",
+          "time": "3d ago",
           "first_seen_at": "2026-12-07T20:38:56.610164+00:00",
           "link": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
           "cover": {
             "type": "template",
             "template_id": "leaves",
             "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "lat": -0.18,
+      "lng": -78.47,
+      "count": 2,
+      "stories": [
+        {
+          "tag": "environment",
+          "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
+          "summary": "Youth-led citizen mapping documents systematic violations of Ecuador's gas flaring ban.",
+          "extended_summary": "Residents of Sucumbíos province, led by 16-year-old Leonela Moncayo, used citizen mapping to document gas flares that persist despite Ecuador's official ban on the practice. The mapping effort provides verifiable evidence of enforcement failures by tracking flare locations and their environmental impacts on local communities. This approach combines grassroots documentation with accountability mechanisms, creating a data-driven record that regulators and policymakers cannot easily dismiss.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:32.329135+00:00",
+          "link": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/",
+          "cover": {
+            "type": "template",
+            "template_id": "wave",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "environment",
+          "title": "The Indigenous Alliance Protecting Five Million Acres of the Amazon",
+          "summary": "Indigenous alliance secures legal protection for two million hectares of Amazon rainforest.",
+          "extended_summary": "Four Indigenous nations in Ecuador's Amazon basin formed the Ceibo Alliance in 2014 to protect over two million hectares from oil extraction and mining threats. Led by Nemonte Nenquimo and Hernán Payaguaje, the coalition combined traditional ecological knowledge with modern tools like GPS mapping and solar technology to achieve a documented legal victory against extractive industries. This represents measurable structural protection of critical rainforest territory through Indigenous-led governance rather than external conservation efforts.",
+          "source": "Fix the News",
+          "time": "14d ago",
+          "first_seen_at": "2026-11-26T17:38:58.830222+00:00",
+          "link": "https://substack.fixthenews.com/p/the-indigenous-alliance-protecting-b4c302bd",
+          "cover": {
+            "type": "template",
+            "template_id": "mountain",
+            "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "lat": 4.71,
+      "lng": -74.07,
+      "count": 2,
+      "stories": [
+        {
+          "tag": "environment",
+          "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
+          "summary": "Colombian rainforest restoration tracked through environmental DNA shows measurable wildlife recovery.",
+          "extended_summary": "El Silencio Nature Reserve in Colombia is using environmental DNA analysis from soil and water samples to document biodiversity recovery in a restored rainforest section. The method detected the return of jaguars and other wildlife species to areas where they had disappeared, providing quantifiable evidence beyond visual sightings. This approach offers a scalable monitoring tool for assessing restoration success across tropical ecosystems and informs conservation strategies.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:53.456045+00:00",
+          "link": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+          "cover": {
+            "type": "template",
+            "template_id": "leaves",
+            "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "community",
+          "title": "In Colombia’s Guaviare, ecotourism offers a new path beyond coca and conflict",
+          "summary": "Colombian region transitions from coca cultivation to sustainable ecotourism employment.",
+          "extended_summary": "In Guaviare, a historically coca-producing region affected by armed conflict, local guides like Yaneth Caicedo now lead tourists through biodiverse forests to view archaeological sites and wildlife. The ecotourism initiative creates legitimate income alternatives for communities previously dependent on illegal crops, while generating measurable employment and preserving both cultural heritage and forest ecosystems. This addresses structural economic drivers of illegal agriculture through market-based incentives rather than enforcement alone.",
+          "source": "Mongabay",
+          "time": "7d ago",
+          "first_seen_at": "2026-12-03T08:50:07.771572+00:00",
+          "link": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
+          "cover": {
+            "type": "template",
+            "template_id": "circles",
+            "color_scheme": "warm"
           }
         }
       ]
@@ -613,7 +708,7 @@
           "summary": "Japan develops offshore wind capacity to diversify energy sources, faces industrial and policy obstacles.",
           "extended_summary": "Japan is expanding offshore wind generation to reduce energy dependence and emissions, with commercial-scale projects recently operational. The government recognizes significant potential but must address infrastructure gaps, strengthen public-private partnerships, and build domestic turbine manufacturing capacity. Success requires coordinated industrial development alongside policy refinement, making this a complex systems-change effort rather than a solved problem.",
           "source": "Mongabay",
-          "time": "19d ago",
+          "time": "20d ago",
           "first_seen_at": "2026-11-20T15:59:02.329537+00:00",
           "link": "https://news.mongabay.com/2026/11/japan-looks-to-offshore-wind-to-boost-energy-security-but-hurdles-remain/",
           "cover": {
@@ -638,7 +733,7 @@
           "summary": "Rohingya refugees restore degraded land through agroforestry in Bangladesh camp.",
           "extended_summary": "Rohingya families in Kutupalong refugee camp are implementing agroforestry techniques to rehabilitate severely degraded landscape while improving food security and livelihoods. The program transforms barren terrain into productive forest gardens through structured planting, benefiting thousands of displaced residents. This approach addresses both environmental restoration and economic needs within constrained camp conditions, demonstrating measurable land recovery outcomes.",
           "source": "Mongabay",
-          "time": "12d ago",
+          "time": "13d ago",
           "first_seen_at": "2026-11-27T17:19:59.369770+00:00",
           "link": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
           "cover": {
@@ -663,7 +758,7 @@
           "summary": "Chester Zoo achieves first-ever secretary bird breeding in captivity.",
           "extended_summary": "Chester Zoo hatched five secretary bird chicks, marking the first successful breeding of this critically endangered African species in UK captivity. Secretary birds, ground-dwelling raptors native to African savannas, face severe population decline from habitat loss and human persecution. The breeding success represents progress in captive conservation programs designed to maintain genetic diversity and potentially support future reintroduction efforts for the species.",
           "source": "Mongabay",
-          "time": "4d ago",
+          "time": "5d ago",
           "first_seen_at": "2026-12-05T16:13:29.017065+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
           "cover": {
@@ -688,7 +783,7 @@
           "summary": "China's mangrove forests doubled since 1998, restoring habitat for 397 bird species.",
           "extended_summary": "China reversed decades of mangrove loss through coordinated restoration efforts between 1998 and 2020, expanding forest cover by more than 100%. The recovery enabled bird species diversity to increase from 148 to 397 recorded species in these coastal ecosystems. This outcome demonstrates how large-scale habitat restoration can measurably rebuild biodiversity after severe historical decline, with implications for other nations managing mangrove conservation.",
           "source": "Mongabay",
-          "time": "16d ago",
+          "time": "17d ago",
           "first_seen_at": "2026-11-23T19:05:46.444899+00:00",
           "link": "https://news.mongabay.com/short-article/2026/11/chinas-mangroves-have-bounced-back-birds-have-returned-too/",
           "cover": {
@@ -713,7 +808,7 @@
           "summary": "Spanish city reduced car traffic, improving air quality and urban livability despite economic concerns.",
           "extended_summary": "Pontevedra, Spain implemented a car reduction policy that measurably improved air quality and public space usage. The initiative affected local workers like taxi drivers, who despite initial concerns, adapted as the city's pedestrian-focused infrastructure proved functional. The policy demonstrates that structural urban change can work at scale, with documented environmental and quality-of-life improvements, though the article appears incomplete regarding specific metrics and long-term economic outcomes.",
           "source": "Reasons to be Cheerful",
-          "time": "16d ago",
+          "time": "17d ago",
           "first_seen_at": "2026-11-23T19:05:27.725715+00:00",
           "link": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
           "cover": {
@@ -738,7 +833,7 @@
           "summary": "DRC launches program to grant community forest land titles covering 7.1 million hectares.",
           "extended_summary": "The Democratic Republic of Congo is implementing a forestry initiative to formalize community land rights across 7.1 million hectares—roughly the size of Ireland. The program recognizes indigenous and local communities as stewards while aiming to protect the region's critical biodiversity. Though the article notes significant implementation challenges remain, the structural approach of legal land titling represents a documented conservation strategy that balances environmental protection with community rights.",
           "source": "Mongabay",
-          "time": "12d ago",
+          "time": "13d ago",
           "first_seen_at": "2026-11-27T17:20:22.706545+00:00",
           "link": "https://news.mongabay.com/2026/11/community-forests-offer-hope-for-conservation-in-drc-but-major-hurdles-remain/",
           "cover": {
@@ -763,7 +858,7 @@
           "summary": "Indigenous Philippine farmers document soil degradation linked to chemical agriculture practices.",
           "extended_summary": "T'boli farmers in Mindanao, Philippines are systematically investigating connections between intensive chemical farming and accelerating soil erosion in their region. Led by farmer Welna Sumulde and drawing on generations of Indigenous land knowledge, the initiative combines traditional soil observation with documentation of degradation patterns. The research aims to establish empirical evidence linking agrochemical use to measurable soil health decline, potentially informing agricultural policy and land management decisions in the region.",
           "source": "Mongabay",
-          "time": "18d ago",
+          "time": "19d ago",
           "first_seen_at": "2026-11-21T15:11:53.848383+00:00",
           "link": "https://news.mongabay.com/2026/11/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
           "cover": {
@@ -788,7 +883,7 @@
           "summary": "Young advocate's three-year dementia ward residency sparks international movement to unlock nursing homes.",
           "extended_summary": "Teun Toebes, a Dutch healthcare innovator, lived as a housemate in a locked dementia ward for 3.5 years starting at age 21, challenging conventional institutional care models. His experience generated an international movement, documentary, and advocacy campaign pushing for structural changes to open locked nursing home doors. The initiative demonstrates measurable cultural shifts in how facilities approach resident autonomy and quality of life, with documented examples from South Africa and American intergenerational programs showing practical alternatives to restrictive care models.",
           "source": "Fix the News",
-          "time": "19d ago",
+          "time": "20d ago",
           "first_seen_at": "2026-11-20T15:59:59.463562+00:00",
           "link": "https://substack.fixthenews.com/p/he-moved-into-a-dementia-ward-at-2c7",
           "cover": {
@@ -813,7 +908,7 @@
           "summary": "Student-led movement topples Serbian strongman after 14 years in power",
           "extended_summary": "A leaderless student movement successfully removed Aleksandar Vučić from power in Serbia's October 2026 parliamentary election, ending 14 years of authoritarian control. The movement mobilized after a 2023 railway station collapse killed 16 people, catalyzing sustained youth activism that ultimately secured electoral victory without formal party structures or centralized leadership. This represents a measurable shift in democratic governance achieved through sustained grassroots organizing against entrenched political control.",
           "source": "Fix the News",
-          "time": "18d ago",
+          "time": "19d ago",
           "first_seen_at": "2026-11-21T15:12:38.318165+00:00",
           "link": "https://substack.fixthenews.com/p/359-kids-these-days-mafia-decolonisation",
           "cover": {
@@ -838,7 +933,7 @@
           "summary": "Zambian farm converts airline food waste into compost and livestock feed.",
           "extended_summary": "A 10-hectare farm outside Lusaka has established a partnership with the airline servicing the capital's airport to redirect organic waste from meal preparation. Rather than discarding food scraps, the farm converts them into compost and animal feed, closing a resource loop that previously sent waste to landfills. The arrangement benefits both the airline through waste reduction and the farm through feedstock acquisition, creating a replicable model for reducing food waste in the aviation sector.",
           "source": "Mongabay",
-          "time": "16d ago",
+          "time": "17d ago",
           "first_seen_at": "2026-11-23T19:05:57.700159+00:00",
           "link": "https://news.mongabay.com/2026/11/from-farm-to-airline-plates-a-zambia-farm-closes-its-food-waste-loop/",
           "cover": {
@@ -863,7 +958,7 @@
           "summary": "Over 250 kiwi reintroduced to Wellington hills after 150-year absence through Māori-led conservation effort.",
           "extended_summary": "The Capital Kiwi project successfully reintroduced more than 250 kiwi to the hills surrounding Wellington, New Zealand's capital, marking their return after 150 years of local extinction. The initiative involved Indigenous iwi, community members, and private landowners working collaboratively on habitat restoration and species reestablishment. This measurable outcome demonstrates a scalable model for ecosystem recovery led by Indigenous stewardship in an urban-adjacent landscape.",
           "source": "Mongabay",
-          "time": "15d ago",
+          "time": "16d ago",
           "first_seen_at": "2026-11-24T18:45:29.130673+00:00",
           "link": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/",
           "cover": {
@@ -888,7 +983,7 @@
           "summary": "Indigenous women restore native forests in Bolivia to rebuild depleted water sources.",
           "extended_summary": "Indigenous women in Cochabamba, Bolivia are replanting native Kewiña trees on deforested mountain slopes to restore water sources in the region. The high-elevation Tunari range lost its forest cover over decades, replaced by agricultural uses and degraded vegetation. This community-led reforestation effort combines traditional ecological knowledge with measurable watershed restoration goals, addressing both environmental degradation and water scarcity affecting local populations.",
           "source": "Mongabay",
-          "time": "15d ago",
+          "time": "16d ago",
           "first_seen_at": "2026-11-24T18:45:21.751485+00:00",
           "link": "https://news.mongabay.com/2026/11/in-the-bolivian-andes-indigenous-women-plant-native-trees-to-restore-water-sources/",
           "cover": {
@@ -913,34 +1008,9 @@
           "summary": "Mauritius kestrel recovered from four birds to hundreds through coordinated breeding and predator control.",
           "extended_summary": "The Mauritius kestrel declined to just four individuals by 1974, prompting conservationists to implement captive breeding, predator control, and strategic releases despite skepticism about resource allocation. The species rebounded to several hundred birds, demonstrating that even critically endangered species can recover with sustained intervention. This case challenges assumptions about which conservation efforts merit investment and shows measurable success in reversing near-extinction.",
           "source": "Mongabay",
-          "time": "14d ago",
+          "time": "15d ago",
           "first_seen_at": "2026-11-25T17:53:35.108302+00:00",
           "link": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
-          "cover": {
-            "type": "template",
-            "template_id": "mountain",
-            "color_scheme": "moss"
-          }
-        }
-      ]
-    },
-    {
-      "code": "EC",
-      "name": "Ecuador",
-      "flag": "🇪🇨",
-      "lat": -0.18,
-      "lng": -78.47,
-      "count": 1,
-      "stories": [
-        {
-          "tag": "environment",
-          "title": "The Indigenous Alliance Protecting Five Million Acres of the Amazon",
-          "summary": "Indigenous alliance secures legal protection for two million hectares of Amazon rainforest.",
-          "extended_summary": "Four Indigenous nations in Ecuador's Amazon basin formed the Ceibo Alliance in 2014 to protect over two million hectares from oil extraction and mining threats. Led by Nemonte Nenquimo and Hernán Payaguaje, the coalition combined traditional ecological knowledge with modern tools like GPS mapping and solar technology to achieve a documented legal victory against extractive industries. This represents measurable structural protection of critical rainforest territory through Indigenous-led governance rather than external conservation efforts.",
-          "source": "Fix the News",
-          "time": "13d ago",
-          "first_seen_at": "2026-11-26T17:38:58.830222+00:00",
-          "link": "https://substack.fixthenews.com/p/the-indigenous-alliance-protecting-b4c302bd",
           "cover": {
             "type": "template",
             "template_id": "mountain",
@@ -963,7 +1033,7 @@
           "summary": "Congo residents sue foundry over lead pollution, demanding tests and compensation.",
           "extended_summary": "Nearly 120 residents of Vindoulou in Pointe-Noire, Republic of Congo, filed a civil claim against a foundry operator for lead contamination. The Vindoulou Residents' Collective, supported by environmental scientists, seeks independent testing and damages. The case represents a structured legal challenge to industrial pollution in a region where enforcement mechanisms are often weak, potentially establishing precedent for community remediation rights.",
           "source": "Mongabay",
-          "time": "12d ago",
+          "time": "13d ago",
           "first_seen_at": "2026-11-27T17:20:01.167743+00:00",
           "link": "https://news.mongabay.com/2026/11/in-republic-of-congo-residents-and-a-scientist-take-on-a-fight-against-lead-pollution/",
           "cover": {
@@ -988,7 +1058,7 @@
           "summary": "Whale populations recovering off Argentina's coast after commercial hunting ban.",
           "extended_summary": "Decades of commercial whaling devastated cetacean populations along Argentina's coast. Scientists now document species returning to the Argentine Sea, using monitoring technology to track migration and feeding patterns. The recovery demonstrates how hunting bans can reverse population collapse, though the article notes emerging threats remain. This represents measurable ecological recovery, though the story's framing suggests ongoing challenges limit its impact.",
           "source": "Mongabay",
-          "time": "12d ago",
+          "time": "13d ago",
           "first_seen_at": "2026-11-27T17:20:10.944172+00:00",
           "link": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/",
           "cover": {
@@ -1013,7 +1083,7 @@
           "summary": "Women-led team reintroduced Darwin's rheas to Chilean Patagonia as part of major rewilding initiative.",
           "extended_summary": "A women-led conservation team successfully reintroduced more than a dozen Darwin's rheas into Patagonia National Park in Chile during 2024. The effort, conducted by Rewilding Chile, represents a measurable step in South America's largest rewilding initiative to restore populations of the region's iconic flightless birds. The project demonstrates both concrete species recovery outcomes and institutional capacity-building through gender-diverse leadership in conservation work.",
           "source": "Mongabay",
-          "time": "7d ago",
+          "time": "8d ago",
           "first_seen_at": "2026-12-02T04:10:37.505826+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
           "cover": {
@@ -1038,38 +1108,13 @@
           "summary": "Jamaica reintroduced over 1,000 rock iguanas to native habitat through decade-long conservation program.",
           "extended_summary": "Jamaica's rock iguana, once presumed extinct, has been successfully reestablished in the wild through a sustained breeding and release program spanning more than ten years. Conservationists released 33 individuals into Hellshire Hills in November, bringing the total reintroduced population past 1,000 animals. The program demonstrates how structured habitat restoration and captive breeding can reverse species decline, with measurable population growth in a formerly lost endemic species.",
           "source": "Mongabay",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:50:13.581400+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
           "cover": {
             "type": "template",
             "template_id": "wave",
             "color_scheme": "moss"
-          }
-        }
-      ]
-    },
-    {
-      "code": "CO",
-      "name": "Colombia",
-      "flag": "🇨🇴",
-      "lat": 4.71,
-      "lng": -74.07,
-      "count": 1,
-      "stories": [
-        {
-          "tag": "community",
-          "title": "In Colombia’s Guaviare, ecotourism offers a new path beyond coca and conflict",
-          "summary": "Colombian region transitions from coca cultivation to sustainable ecotourism employment.",
-          "extended_summary": "In Guaviare, a historically coca-producing region affected by armed conflict, local guides like Yaneth Caicedo now lead tourists through biodiverse forests to view archaeological sites and wildlife. The ecotourism initiative creates legitimate income alternatives for communities previously dependent on illegal crops, while generating measurable employment and preserving both cultural heritage and forest ecosystems. This addresses structural economic drivers of illegal agriculture through market-based incentives rather than enforcement alone.",
-          "source": "Mongabay",
-          "time": "6d ago",
-          "first_seen_at": "2026-12-03T08:50:07.771572+00:00",
-          "link": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
-          "cover": {
-            "type": "template",
-            "template_id": "circles",
-            "color_scheme": "warm"
           }
         }
       ]
@@ -1088,7 +1133,7 @@
           "summary": "Rice field conservation in Guinea-Bissau protects critical stopover habitat for migratory birds.",
           "extended_summary": "Guinea-Bissau's Mansôa River Valley serves as essential habitat for thousands of migratory birds, including black-tailed godwits traveling from European breeding grounds to African wintering areas. Local rice farming practices maintain wetland ecosystems these species depend on during their journey. Conservation efforts that sustain traditional rice fields address both biodiversity and rural livelihoods, though the article provides limited quantitative outcomes or policy details.",
           "source": "Mongabay",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:50:09.662997+00:00",
           "link": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
           "cover": {
@@ -1113,7 +1158,7 @@
           "summary": "Confiscated endangered vipers from wildlife trafficking successfully returned to Iranian mountains.",
           "extended_summary": "Ten spider-tailed horned vipers, seized from smugglers at an Iranian airport in October, were reintroduced to the Zagros Mountains after health assessments confirmed their fitness for release. The species faces severe pressure from illegal pet trade trafficking. Researchers conducted weeks of testing before release, demonstrating a structured recovery protocol for a critically endangered snake found only in Iran's semiarid regions.",
           "source": "Mongabay",
-          "time": "5d ago",
+          "time": "6d ago",
           "first_seen_at": "2026-12-04T15:46:19.081973+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
           "cover": {
@@ -1138,7 +1183,7 @@
           "summary": "Fragmented elephant herds in Sri Lanka signal habitat loss and population stress.",
           "extended_summary": "Researchers studying Asian elephants in Sri Lanka's Udawalawe National Park documented declining social cohesion among wild herds, indicating ecosystem degradation. The fracturing of traditional elephant family networks—detectable through behavioral and movement pattern analysis—serves as an early-warning system for broader habitat fragmentation. This measurable shift in animal behavior demonstrates how landscape changes directly disrupt species survival mechanisms, with implications for conservation strategy across the region.",
           "source": "Mongabay",
-          "time": "5d ago",
+          "time": "6d ago",
           "first_seen_at": "2026-12-04T15:45:57.270344+00:00",
           "link": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
           "cover": {
@@ -1163,7 +1208,7 @@
           "summary": "Namibian NGO rescues fur seals from fishing gear entanglement through direct intervention.",
           "extended_summary": "An NGO in Namibia operates a rescue program removing discarded fishing equipment from Cape fur seals that become fatally entangled. The organization conducts field operations to locate and free affected animals, addressing a documented mortality threat from marine debris. While the article emphasizes individual rescues, the program represents structured intervention against a known problem, though broader systemic outcomes remain unclear.",
           "source": "Mongabay",
-          "time": "5d ago",
+          "time": "6d ago",
           "first_seen_at": "2026-12-04T15:46:17.280139+00:00",
           "link": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
           "cover": {
@@ -1188,7 +1233,7 @@
           "summary": "Captive breeding program raises four chicks of critically endangered Fatu Hiva monarch bird.",
           "extended_summary": "A breeding center in French Polynesia has successfully reared four chicks of the Fatu Hiva monarch, a species reduced to just 22 individuals worldwide and found only on one remote island. The program represents a targeted conservation effort to prevent extinction of one of the world's rarest birds. While early-stage, the captive breeding work demonstrates measurable progress toward population recovery through structured intervention.",
           "source": "Good News Network",
-          "time": "3d ago",
+          "time": "4d ago",
           "first_seen_at": "2026-12-06T16:14:11.664854+00:00",
           "link": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
           "cover": {
@@ -1213,7 +1258,7 @@
           "summary": "Study questions sustainability of Botswana's elephant trophy hunting quotas despite stable population.",
           "extended_summary": "Researchers analyzing Botswana's elephant trophy hunting program found that current quotas disproportionately target mature males, creating a dependency on migration from protected areas to maintain populations. While Botswana's overall elephant population of 140,000 remains stable, the study suggests hunting practices may not be genuinely sustainable long-term. This peer-reviewed finding challenges wildlife management assumptions and informs 2026 quota decisions affecting both conservation and local economies.",
           "source": "Mongabay",
-          "time": "2d ago",
+          "time": "3d ago",
           "first_seen_at": "2026-12-07T20:38:54.635034+00:00",
           "link": "https://news.mongabay.com/2026/12/botswanas-trophy-hunting-quotas-for-elephants-are-unsustainable-new-study-suggests/",
           "cover": {
@@ -1238,7 +1283,7 @@
           "summary": "Seoul's otter population recovers following habitat restoration efforts along urban waterways.",
           "extended_summary": "South Korea has documented increasing otter sightings in Seoul's urban waterways, particularly along Seongnae Creek and the Han River, following habitat rehabilitation initiatives. The recovery indicates successful ecosystem restoration in an urban setting where otters had nearly disappeared. The project involved creek restoration and water quality improvements, demonstrating that large cities can restore wildlife populations alongside human activity.",
           "source": "Mongabay",
-          "time": "1d ago",
+          "time": "2d ago",
           "first_seen_at": "2026-12-08T19:24:59.627750+00:00",
           "link": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
           "cover": {
@@ -1250,20 +1295,85 @@
       ]
     },
     {
+      "code": "LT",
+      "name": "Lithuania",
+      "flag": "🇱🇹",
+      "lat": 54.69,
+      "lng": 25.28,
+      "count": 1,
+      "stories": [
+        {
+          "tag": "environment",
+          "title": "Country’s Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser",
+          "summary": "Lithuanian activists acquire old-growth oak forest to prevent logging and protect rare wildlife habitat.",
+          "extended_summary": "Activists in Lithuania successfully purchased one of the country's few remaining old-growth oak forests through a fundraising campaign, permanently preventing commercial logging. The protected woodland contains mature oaks between 130-140 years old and serves as habitat for endangered species including Ural owls, capercaillie, and grey-headed woodpeckers. The acquisition represents a concrete conservation outcome with measurable ecological benefit, though the article lacks specific funding amounts or long-term management details.",
+          "source": "Good News Network",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:52:45.321115+00:00",
+          "link": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+          "cover": {
+            "type": "template",
+            "template_id": "mountain",
+            "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "flag": "🇨🇷",
+      "lat": 9.93,
+      "lng": -84.08,
+      "count": 1,
+      "stories": [
+        {
+          "tag": "environment",
+          "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+          "summary": "Costa Rica creates wildlife corridors through farmland to connect protected areas for tapirs.",
+          "extended_summary": "Ecologist Sofía Pastor-Parajeles discovered that agricultural lands, including tangerine farms, can function as safe passages linking fragmented protected habitats for Baird's tapirs and other threatened mammals. The corridor approach addresses habitat fragmentation by leveraging existing human-managed landscapes rather than requiring land acquisition. This represents a practical strategy for large mammal conservation in regions where human settlements prevent traditional protected-area expansion.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:59.847863+00:00",
+          "link": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+          "cover": {
+            "type": "template",
+            "template_id": "wave",
+            "color_scheme": "moss"
+          }
+        }
+      ]
+    },
+    {
       "code": "WORLD",
       "name": "World",
       "flag": "🌍",
       "lat": null,
       "lng": null,
-      "count": 19,
+      "count": 21,
       "stories": [
+        {
+          "tag": "environment",
+          "title": "‘Landmark’ agreement on managing bluefin tuna adopted at Pacific fisheries summit",
+          "summary": "Pacific nations adopt long-term management plan for bluefin tuna recovery.",
+          "extended_summary": "The Western and Central Pacific Fisheries Commission approved a comprehensive management strategy for Pacific bluefin tuna, a species that faced potential collapse from overfishing a decade ago. The agreement represents coordinated international action to restore populations through regulated catch limits and enforcement mechanisms. Multiple nations with commercial fishing interests agreed to prioritize species recovery, addressing a resource shared across maritime boundaries and dependent ecosystems.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:51.514790+00:00",
+          "link": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+          "cover": {
+            "type": "template",
+            "template_id": "wave",
+            "color_scheme": "moss"
+          }
+        },
         {
           "tag": "environment",
           "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
           "summary": "Sustained enforcement disrupts organized jaguar trafficking networks across Latin America.",
           "extended_summary": "Law enforcement efforts across seven Latin American countries have successfully fragmented what was previously organized illegal jaguar trade, according to Wildlife Justice Commission investigations between 2023 and 2025. The disruption has forced trafficking operations from open networks into smaller, opportunistic activities. This structural shift in criminal organization demonstrates measurable progress in protecting an endangered species through coordinated regional enforcement strategies.",
           "source": "Mongabay",
-          "time": "1d ago",
+          "time": "2d ago",
           "first_seen_at": "2026-12-08T19:24:48.103260+00:00",
           "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
           "cover": {
@@ -1278,7 +1388,7 @@
           "summary": "Lake Chad water volume doubled in 25 years, expanding irrigable land for 30 million people.",
           "extended_summary": "Lake Chad, historically cited as an environmental collapse symbol, has more than doubled its water volume since 2000, creating irrigation opportunities across 60 million acres across multiple nations. The expansion benefits approximately 30 million people in the region dependent on the lake's resources. This reversal challenges the previous narrative of irreversible climate-driven desertification, though the article lacks detail on causes, sustainability prospects, or whether gains are distributed equitably among affected populations.",
           "source": "Good News Network",
-          "time": "6d ago",
+          "time": "7d ago",
           "first_seen_at": "2026-12-03T08:49:14.652334+00:00",
           "link": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
           "cover": {
@@ -1293,7 +1403,7 @@
           "summary": "Global vaccine alliance immunized 73 million children, averted 2.2 million deaths in 2025.",
           "extended_summary": "Gavi, the Global Vaccine Alliance, reported immunizing a record 73 million children in 2025 and preventing an estimated 2.2 million deaths through supported vaccination programs—approximately 6,000 deaths averted daily. This represents the alliance's highest annual impact and exceeds its five-year target of preventing 7.8 million deaths. The achievement demonstrates measurable progress in global health infrastructure and childhood mortality reduction across multiple countries.",
           "source": "Fix the News",
-          "time": "10d ago",
+          "time": "11d ago",
           "first_seen_at": "2026-11-29T16:07:04.075719+00:00",
           "link": "https://substack.fixthenews.com/p/357-living-planet-marthas-rule-millennials",
           "cover": {
@@ -1308,7 +1418,7 @@
           "summary": "FDA-approved drug baxdrostat shows sustained blood pressure reversal in hormone-related hypertension.",
           "extended_summary": "Baxdrostat, an FDA-approved medication, demonstrated sustained effectiveness in treating primary aldosteronism-driven high blood pressure in recent clinical trials. Study participants showed lasting improvements even after discontinuing the drug, suggesting potential long-term relief for patients with this hormone-related form of hypertension. While the article lacks specific efficacy percentages and participant numbers, the mechanism targets a defined physiological cause rather than merely managing symptoms, representing a meaningful shift in treatment approach for this patient population.",
           "source": "Good News Network",
-          "time": "17d ago",
+          "time": "18d ago",
           "first_seen_at": "2026-11-22T15:08:46.739504+00:00",
           "link": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
           "cover": {
@@ -1323,7 +1433,7 @@
           "summary": "Floating offshore wind technology moves toward commercial deployment across multiple nations.",
           "extended_summary": "Floating wind turbines, deployable in deep ocean waters, represent an emerging renewable energy technology gaining traction internationally. Multiple countries including China, Japan, South Korea, the UK, and EU member states are integrating floating wind into decarbonization strategies. The technology addresses energy generation in deeper waters where traditional fixed turbines are impractical, potentially expanding offshore wind capacity significantly. Early commercialization efforts suggest meaningful expansion ahead, though widespread implementation remains in development stages.",
           "source": "Mongabay",
-          "time": "19d ago",
+          "time": "20d ago",
           "first_seen_at": "2026-11-20T15:59:04.048959+00:00",
           "link": "https://news.mongabay.com/2026/11/floating-wind-is-building-a-lot-of-momentum-toward-commercialization/",
           "cover": {
@@ -1338,7 +1448,7 @@
           "summary": "Study reveals 25% of land reptiles depend on rocky habitats, which lack conservation protection.",
           "extended_summary": "Researchers identified that over one-quarter of terrestrial reptile species rely on rocky environments for essential functions including thermoregulation, predator avoidance, and breeding. Despite this significant dependency, rock habitats receive minimal attention in global conservation planning and policy. The findings highlight a substantial gap in biodiversity protection strategies that could affect hundreds of reptile species worldwide.",
           "source": "Mongabay",
-          "time": "19d ago",
+          "time": "20d ago",
           "first_seen_at": "2026-11-20T15:59:07.751490+00:00",
           "link": "https://news.mongabay.com/short-article/2026/11/one-in-four-land-reptiles-depends-on-rock-habitats-lack-of-protection-leaves-them-in-a-hard-place/",
           "cover": {
@@ -1353,7 +1463,7 @@
           "summary": "Beijing's air quality improved dramatically over a decade; multiple global progress stories highlighted.",
           "extended_summary": "Beijing has reduced air pollution significantly over ten years, shifting from among the world's worst-polluted cities to levels comparable to Sarajevo. The article aggregates several solutions stories across health, climate, rights, development, conservation, and science, though individual outcomes lack specific metrics. A charity donation to an Ecuadorian nursing home addresses care gaps for elderly residents without family support, though the structural funding challenge remains unresolved.",
           "source": "Fix the News",
-          "time": "18d ago",
+          "time": "19d ago",
           "first_seen_at": "2026-11-21T15:12:49.176501+00:00",
           "link": "https://substack.fixthenews.com/p/355-clean-air-meningitis-leopardus",
           "cover": {
@@ -1368,7 +1478,7 @@
           "summary": "Researchers sequence whale genome from breath samples collected by drone.",
           "extended_summary": "An international team led by University of St. Andrews researchers completed the first full genome sequencing of a whale using non-invasive drone-collected breath samples from the blowhole. This method eliminates the need for physical capture or tissue sampling, reducing animal stress and enabling genetic research on marine species. The technique potentially scales to study other hard-to-access wildlife populations and their health status.",
           "source": "Good News Network",
-          "time": "17d ago",
+          "time": "18d ago",
           "first_seen_at": "2026-11-22T15:08:50.245550+00:00",
           "link": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
           "cover": {
@@ -1383,7 +1493,7 @@
           "summary": "Trapezium joint implant restores thumb function in severe arthritis cases.",
           "extended_summary": "Surgeons have developed a ball-and-socket implant to replace the trapezium bone, addressing advanced thumb arthritis that traditionally required bone removal. Trial participants experienced improved range of motion and grip strength, though the article lacks specific outcome metrics or sample sizes. This represents a targeted adaptation of proven joint-replacement technology, with real patient benefit—though broader publication data would strengthen the evidence base.",
           "source": "Good News Network",
-          "time": "16d ago",
+          "time": "17d ago",
           "first_seen_at": "2026-11-23T19:05:18.050463+00:00",
           "link": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
           "cover": {
@@ -1398,7 +1508,7 @@
           "summary": "European wolf populations recover after near-extinction, requiring new coexistence strategies.",
           "extended_summary": "Gray wolves, hunted to near-extinction across Europe by mid-20th century, have rebounded in several countries through legal protections over recent decades. The resurgence represents a measurable conservation achievement, though it has created tension between environmental goals and rural concerns about livestock predation and safety. Managing this recovery requires developing practical frameworks for human-wildlife coexistence across multiple European nations with different regulatory approaches.",
           "source": "Mongabay",
-          "time": "13d ago",
+          "time": "14d ago",
           "first_seen_at": "2026-11-26T17:38:05.642750+00:00",
           "link": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/",
           "cover": {
@@ -1413,7 +1523,7 @@
           "summary": "Atlantic nations adopt shark finning restrictions, though enforcement gaps remain.",
           "extended_summary": "Atlantic fishing nations approved updated regulations on shark finning at an international commission meeting, strengthening enforcement mechanisms for a ban technically in place since 2004. The agreement represents incremental progress on a practice that kills sharks for their fins while dumping bodies at sea. However, conservationists noted that Japan blocked stronger proposals, suggesting political compromise limited the rules' effectiveness. The outcome reflects tension between conservation goals and fishing industry interests.",
           "source": "Mongabay",
-          "time": "13d ago",
+          "time": "14d ago",
           "first_seen_at": "2026-11-26T17:38:20.881836+00:00",
           "link": "https://news.mongabay.com/2026/11/nations-hail-new-shark-finning-rules-in-the-atlantic-conservationists-say-japan-blocked-better-ones/",
           "cover": {
@@ -1428,7 +1538,7 @@
           "summary": "Foundation secures $29.2M grant to strengthen local management of six Southern African protected areas",
           "extended_summary": "The Peace Parks Foundation received $29.2 million from the Rob Walton Foundation to enhance local governance of six critical conservation areas across Southern Africa. The funding targets strengthening management capacity in protected landscapes where community involvement is essential for long-term ecological outcomes. While the grant represents substantial financial commitment to a structural approach—prioritizing local stewardship over external control—the article provides limited evidence of prior results or specific implementation metrics that would demonstrate measurable conservation impact.",
           "source": "Mongabay",
-          "time": "7d ago",
+          "time": "8d ago",
           "first_seen_at": "2026-12-02T04:10:31.828609+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
           "cover": {
@@ -1443,7 +1553,7 @@
           "summary": "Genetic analysis reveals previously unknown bat species across tropical Americas, raising conservation concerns.",
           "extended_summary": "Researchers using genomic techniques have identified cryptic bat species—populations genetically distinct from known species but visually identical—across the tropical Americas. The discovery suggests millions of species may have been misclassified by science, complicating accurate biodiversity counts. This matters for conservation planning, as species thought to be widespread may actually comprise multiple populations with different ecological needs and vulnerability levels. Proper species identification is essential for targeted protection strategies.",
           "source": "Mongabay",
-          "time": "7d ago",
+          "time": "8d ago",
           "first_seen_at": "2026-12-02T04:10:45.407164+00:00",
           "link": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
           "cover": {
@@ -1458,7 +1568,7 @@
           "summary": "Pacific conservation nonprofit secures $23 million funding to combat invasive species across island ecosystems.",
           "extended_summary": "Island Conservation received $23 million in funding to expand invasive species removal efforts across Pacific island ecosystems. The organization currently restores a small fraction of the region's 30,000 islands annually, with the new resources intended to accelerate restoration work. Invasive species pose a major threat to endemic island biodiversity and ecosystem stability. The funding represents meaningful investment in a documented problem, though the article lacks specific outcome metrics or timelines for measurable impact.",
           "source": "Good News Network",
-          "time": "5d ago",
+          "time": "6d ago",
           "first_seen_at": "2026-12-04T15:45:35.735893+00:00",
           "link": "https://www.goodnewsnetwork.org/nonprofit-aims-to-restore-native-ecosystem-on-80-pacific-islands-thanks-to-government-giving/",
           "cover": {
@@ -1473,7 +1583,7 @@
           "summary": "Legal coalition releases template ecocide law for Latin American legislators to adopt.",
           "extended_summary": "Stop Ecocide International and partner organizations developed a standardized legal framework criminalizing large-scale environmental destruction, designed for adaptation across Latin American jurisdictions. The model law aims to address regional biodiversity loss by providing legislators with concrete statutory language. While the framework represents meaningful structural progress toward environmental accountability, actual impact depends on legislative adoption and enforcement—outcomes not yet demonstrated.",
           "source": "Mongabay",
-          "time": "5d ago",
+          "time": "6d ago",
           "first_seen_at": "2026-12-04T15:46:02.760944+00:00",
           "link": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
           "cover": {
@@ -1488,7 +1598,7 @@
           "summary": "Global renewable energy capacity continues expanding despite stalled UN climate negotiations.",
           "extended_summary": "Renewable electricity generation, particularly from wind and solar installations, has grown substantially over the past decade, outpacing coal production in some regions. This expansion occurs independent of recent UN climate conference outcomes that failed to advance commitments on electrification and fossil fuel phase-out. The trend suggests market forces and national policies are driving energy transition progress, though the article lacks specific capacity figures or timelines needed to assess structural impact comprehensively.",
           "source": "Mongabay",
-          "time": "4d ago",
+          "time": "5d ago",
           "first_seen_at": "2026-12-05T16:13:20.597694+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
           "cover": {
@@ -1503,7 +1613,7 @@
           "summary": "Organizations deploy trained community health workers and solar power to reduce maternal mortality in underserved regions.",
           "extended_summary": "Three organizations—Last Mile Health, We Care Solar, and Direct Relief—are addressing preventable maternal deaths in remote and crisis-affected areas. Last Mile Health trains community health workers in places like Liberia; We Care Solar installs reliable electricity in Nigerian maternity clinics where women currently give birth without adequate lighting; Direct Relief supports midwives in war zones. Together they tackle infrastructure and workforce gaps that contribute to the two maternal deaths occurring every minute globally.",
           "source": "Fix the News",
-          "time": "4d ago",
+          "time": "5d ago",
           "first_seen_at": "2026-12-05T16:14:11.683319+00:00",
           "link": "https://substack.fixthenews.com/p/changing-the-story-of-childbirth-92d",
           "cover": {
@@ -1518,7 +1628,7 @@
           "summary": "Study shows chemical pollution alters fish behavior, suggesting broader ecosystem impacts.",
           "extended_summary": "Researchers using zebrafish models documented that environmental contaminants produce behavioral changes alongside known physical effects like deformities and reduced reproduction. The finding suggests pollution's impacts extend to personality and behavioral traits, potentially affecting survival and social interactions in wild populations. This peer-reviewed work indicates how chemical exposure cascades through ecosystems in ways previously unmeasured, though field validation beyond laboratory zebrafish remains needed.",
           "source": "Mongabay",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:13:31.719226+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds/",
           "cover": {
@@ -1533,13 +1643,28 @@
           "summary": "Women-led antipoaching groups in Zimbabwe and South Africa formalize knowledge-sharing partnership.",
           "extended_summary": "Zimbabwe's Akashinga and South Africa's Black Mambas, both women-led ranger initiatives, announced a formal collaboration to improve wildlife protection effectiveness. The partnership includes joint training exercises, reciprocal visits, and systematic experience-sharing between the two organizations. While the announcement demonstrates regional coordination in conservation, the article provides limited data on measurable outcomes or specific performance improvements resulting from the collaboration.",
           "source": "Mongabay",
-          "time": "just now",
+          "time": "1d ago",
           "first_seen_at": "2026-12-09T22:13:39.291273+00:00",
           "link": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
           "cover": {
             "type": "template",
             "template_id": "mountain",
             "color_scheme": "moss"
+          }
+        },
+        {
+          "tag": "science",
+          "title": "Scientists predict when to plant native nuts in Southern Africa",
+          "summary": "Research provides planting guidance for bambara groundnuts to boost food security",
+          "extended_summary": "Scientists completed a study offering evidence-based planting recommendations for bambara groundnuts, an underutilized crop across Southern Africa. The work targets farmers in Eswatini, Lesotho, and South Africa, where diversifying agricultural production could strengthen regional food security. While the research itself appears peer-reviewed and practical, the article lacks specific outcomes or adoption metrics that would demonstrate measurable impact on farming practices or food production thus far.",
+          "source": "Mongabay",
+          "time": "just now",
+          "first_seen_at": "2026-12-10T23:53:36.585155+00:00",
+          "link": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+          "cover": {
+            "type": "template",
+            "template_id": "constellation",
+            "color_scheme": "sky"
           }
         }
       ]
